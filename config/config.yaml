@@ -1,0 +1,14 @@
+extractive:
+  method: "textrank"
+  num_sentences: 3
+  similarity_threshold: 0.3
+abstractive:
+  model_name: "facebook/bart-large-cnn"
+  max_length: 150
+  min_length: 40
+  num_beams: 4
+  length_penalty: 2.0
+evaluation:
+  metrics: ["rouge-1", "rouge-2", "rouge-l"]
+data:
+  sample_path: "data/sample_articles.json"

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Climate Change Effects on Agriculture",
+    "text": "Climate change is having a profound impact on global agriculture. Rising temperatures are altering growing seasons and crop yields worldwide. Farmers in many regions are experiencing more frequent droughts and extreme weather events. Research indicates that wheat yields could decline by up to 6 percent for each degree Celsius increase in global temperature. Meanwhile, tropical regions face the greatest risks, with staple crop production potentially falling by 20 percent by 2050. Scientists are developing heat-resistant crop varieties to help farmers adapt. Irrigation systems and water management practices are also being modernized to cope with changing rainfall patterns.",
+    "reference_summary": "Climate change significantly impacts global agriculture through rising temperatures and extreme weather, potentially reducing crop yields. Scientists are developing heat-resistant varieties and modern irrigation to help adaptation."
+  },
+  {
+    "title": "Advances in Quantum Computing",
+    "text": "Quantum computing has made significant strides in recent years with major technology companies investing billions in research. Unlike classical computers that use bits, quantum computers use qubits that can exist in superposition states. This allows them to solve certain problems exponentially faster than traditional machines. Recent breakthroughs include achieving quantum supremacy on specific computational tasks. Error correction remains a major challenge, as quantum states are extremely fragile and prone to decoherence. Researchers are exploring various approaches including topological qubits and ion trap architectures. The technology could revolutionize drug discovery, cryptography, and optimization problems.",
+    "reference_summary": "Quantum computing advances rapidly with major investments. Using qubits in superposition, these computers solve certain problems much faster. Despite error correction challenges, the technology could transform drug discovery and cryptography."
+  },
+  {
+    "title": "The Rise of Electric Vehicles",
+    "text": "Electric vehicle adoption has accelerated dramatically in the past five years. Battery technology improvements have increased range while reducing costs significantly. Major automakers have committed to transitioning their entire lineups to electric power by 2035. Charging infrastructure is expanding rapidly across developed nations with both public and home charging solutions. Government incentives including tax credits and emissions regulations are driving consumer adoption. However, challenges remain including charging time, cold weather performance, and the environmental impact of battery manufacturing. The used EV market is also growing, making electric vehicles more accessible to a broader population.",
+    "reference_summary": "Electric vehicle adoption is surging due to better batteries, automaker commitments, expanding charging infrastructure, and government incentives. Challenges include charging times and battery manufacturing impact."
+  }
+]
